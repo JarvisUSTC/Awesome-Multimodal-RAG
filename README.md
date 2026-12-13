@@ -43,6 +43,7 @@ A curated list of the latest advancements, papers, tools, and datasets for **Mul
 
 ### 🧠 General Multimodal RAG
 - **Key Papers:**
+  - [🔗 MG²-RAG: Multi-Granularity Graph for Multimodal Retrieval-Augmented Generation](https://arxiv.org/abs/2604.04969) - Retrieves visual and textual evidence at multiple granularities using a hierarchical graph. [Code](https://github.com/Daboolu/MG2-RAG) ⏰ *2026-04*
   - [🌍 GME: Improving Universal Multimodal Retrieval by Multimodal LLMs](http://arxiv.org/abs/2412.16855) - A robust multimodal embedding model developed by Alibaba, trained on 8 million instances, designed for general multimodal retrieval. It supports single-modal, cross-modal, fused-modal retrieval, and visual documents retrieval. ⏰ *2024-12*
   - [🧩 MegaPairs: Massive Data Synthesis For Universal Multimodal Retrieval](http://arxiv.org/abs/2412.14475) - Introduces a novel data synthesis method to create large-scale synthetic datasets for enhanced multimodal retrieval. ⏰ *2024-12*
   - [🔄 Progressive Multimodal Reasoning via Active Retrieval](http://arxiv.org/abs/2412.14835) - Proposes a progressive reasoning framework leveraging active retrieval for multimodal tasks. ⏰ *2024-12*
@@ -57,6 +58,7 @@ A curated list of the latest advancements, papers, tools, and datasets for **Mul
 
 ### 🔍 Domain-Specific Multimodal RAG
 - **Key Papers:**
+  - [📰 Knowledge Completes the Vision: A Multimodal Entity-aware Retrieval-Augmented Generation Framework for News Image Captioning](https://arxiv.org/abs/2511.21002) - Retrieves entity-specific context to ground news image captions in names and events. [Code](https://github.com/youxiaoxing/MERGE) ⏰ *2025-11*
   - [🧬 AlzheimerRAG: Multimodal Retrieval Augmented Generation for PubMed articles](http://arxiv.org/abs/2412.16701) - Focuses on biomedical applications. ⏰ *2024-12*
 
 ---
