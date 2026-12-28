@@ -76,6 +76,7 @@ A curated list of the latest advancements, papers, tools, and datasets for **Mul
   - [📚 M-Longdoc: A Benchmark For Multimodal Super-Long Document Understanding And A Retrieval-Aware Tuning Framework](http://arxiv.org/abs/2411.06176) - A benchmark consisting of 851 samples featuring lengthy and diverse multimodal content, including text, figures, and tables, drawn from academic papers, technical manuals, and financial reports. ⏰ *2024-11*
   - [📚 MMLongBench-Doc: Benchmarking Long-context Document Understanding with Visualizations](http://arxiv.org/abs/2407.01523) - A long-context multimodal benchmark of 1,082 expert-annotated questions based on 135 lengthy PDF documents (average 47.5 pages), requiring evidence from diverse sources (text, images, tables, charts) and locations. Notably, 33.7% are cross-page questions, and 20.6% are unanswerable to evaluate hallucination detection. ⏰ *2024-07*
   - [📚 SPIQA: A Dataset for Multimodal Question Answering on Scientific Papers](http://arxiv.org/abs/2407.09413) - A large-scale QA dataset (270k questions, 25k papers) specifically designed to interpret complex figures and tables within the context of scientific research articles across various domains of computer science. ⏰ *2024-07*
+  - [📚 OmniDocStructBench & WikiStruct v0](https://github.com/omnidocai/OmniDocStructBench) - Apache-2.0 document layout detection benchmark (DocLayNet, OmniDocBench, ICDAR-2023) plus the CC BY-SA 4.0 WikiStruct v0 dataset (415 Wikipedia-typeset pages across 10 languages incl. RTL Arabic, with clean, scan, and photo copies; [Leaderboard](https://omnidocai.github.io/OmniDocStructBench/)). ⏰ *2026-12*
 
 ---
 
@@ -85,6 +86,7 @@ A curated list of the latest advancements, papers, tools, and datasets for **Mul
   - [🔥 Kiln](https://kiln.tech) - Build a RAG in 5 minutes using drag-and-drop. Kiln is a free tool for building production-ready AI systems, supporting RAG pipelines (text, image, audio, video), evaluations, agents, MCP tool-calling, synthetic data generation, and fine-tuning. [GitHub](https://github.com/Kiln-AI/Kiln) ⏰ *2025-11*
   - [🔨 Together Cookbook](https://github.com/togethercomputer/together-cookbook) - It is a collection of code and guides designed to help developers build with open source models using Together AI. ⏰ *2024-12*
   - [📊 Pixeltable](https://github.com/pixeltable/pixeltable) - Declarative multimodal AI data engine supporting document/media chunking, embedding generation, hybrid vector search, and incremental updates for Multimodal RAG. [GitHub](https://github.com/pixeltable/pixeltable) ⏰ *2024-03*
+  - [📄 PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Apache-2.0 25-class document layout analysis and reading-order engine with box-level parity across ONNX Runtime, OpenVINO, PaddlePaddle, and Rust (`1.32x` V100, `1.42x` Xeon ORT vs. PaddleX API) for multimodal PDF/document RAG ingestion ([Paper](https://github.com/omnidocai/PP-DocLayoutV4/blob/main/paper/PP-DocLayoutV4-ONNX.pdf), [Hugging Face](https://huggingface.co/omnidoc/PP-DocLayoutV4), [OmniDoc](https://omnidoc.top/)). ⏰ *2026-12*
 
 ---
 
