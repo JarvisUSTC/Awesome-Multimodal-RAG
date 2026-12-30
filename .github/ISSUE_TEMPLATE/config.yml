@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contribution Guidelines
+    url: https://github.com/JarvisUSTC/Awesome-Multimodal-RAG/blob/main/CONTRIBUTING.md
+    about: Read entry formatting and taxonomy rules before opening a PR.
