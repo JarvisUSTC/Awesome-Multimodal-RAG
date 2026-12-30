@@ -1,0 +1,57 @@
+name: Check README
+
+on:
+  pull_request:
+    paths:
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - ".github/scripts/validate_readme.py"
+      - ".github/workflows/check-readme.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "CONTRIBUTING.md"
+  schedule:
+    # Weekly link health check (Monday 04:00 UTC)
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-format:
+    name: Validate README Structure & Formatting
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run README validator
+        run: python3 .github/scripts/validate_readme.py README.md
+
+  check-links:
+    name: Check External Links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run Lychee link checker
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --verbose
+            --max-retries 2
+            --accept 200,206,403,429
+            --exclude "https://img\.shields\.io/"
+            README.md
+          fail: true

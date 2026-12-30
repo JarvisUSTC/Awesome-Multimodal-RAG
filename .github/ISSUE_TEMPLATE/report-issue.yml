@@ -1,0 +1,19 @@
+name: Report Broken Link or Metadata Fix
+description: Report a dead URL, wrong date, newly accepted venue, or categorization issue.
+title: "[Fix] "
+labels: ["bug"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Affected Entry
+      placeholder: "Name of the paper, dataset, or tool in README.md"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs to be fixed?
+      placeholder: Describe the broken link, updated conference venue, corrected date, or suggested section.
+    validations:
+      required: true

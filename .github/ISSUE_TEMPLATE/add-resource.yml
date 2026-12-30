@@ -1,0 +1,51 @@
+name: Suggest a Resource
+description: Recommend a new paper, survey, benchmark, dataset, or tool for Multimodal RAG.
+title: "[Resource] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Surveys and Tutorials
+        - Multimodal Retrieval and Embeddings
+        - General, Graph, and Agentic Multimodal RAG
+        - Multimodal Document RAG
+        - Video and Audio Multimodal RAG
+        - Domain-Specific Multimodal RAG
+        - Benchmarks and Datasets
+        - Tools and Frameworks
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title / Project Name
+      placeholder: "e.g., ColPali: Efficient Document Retrieval with Vision Language Models"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary URL (arXiv / Proceedings / GitHub / Dataset)
+      placeholder: "https://arxiv.org/abs/XXXX.XXXXX"
+    validations:
+      required: true
+  - type: input
+    id: venue_date
+    attributes:
+      label: Venue & Date (YYYY-MM)
+      placeholder: "e.g., ICLR 2026 · 2025-10"
+  - type: input
+    id: extra_links
+    attributes:
+      label: Companion Links (Code / Model / Dataset / Project)
+      placeholder: "https://github.com/..."
+  - type: textarea
+    id: summary
+    attributes:
+      label: Concise Description (1–2 sentences)
+      placeholder: Summarize the key contribution and relevance to Multimodal RAG.
+    validations:
+      required: true
